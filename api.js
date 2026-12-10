@@ -1,17 +1,23 @@
 var API_URL = "https://todo-api-0hhb.onrender.com/api";
 
+
 function pegarToken() {
   return localStorage.getItem("token");
 }
+
+
 function salvarLogin(token, usuario) {
   localStorage.setItem("token", token);
   localStorage.setItem("usuario", usuario);
 }
+
+
 function sair() {
   localStorage.removeItem("token");
   localStorage.removeItem("usuario");
   window.location.href = "index.html";
 }
+
 
 function montarCabecalhos() {
   var cabecalhos = {
@@ -26,13 +32,14 @@ function montarCabecalhos() {
   return cabecalhos;
 }
 
+
 async function chamarApi(caminho, metodo, dados) {
   var opcoes = {
     method: metodo,
     headers: montarCabecalhos()
   };
 
-
+  
   if (dados) {
     opcoes.body = JSON.stringify(dados);
   }
@@ -115,6 +122,12 @@ function criarTarefa(titulo) {
 function marcarTarefa(id, feita) {
   return chamarApi("/tasks/" + id + "/", "PATCH", {
     done: feita
+  });
+}
+
+function editarTarefa(id, novoTitulo) {
+  return chamarApi("/tasks/" + id + "/", "PATCH", {
+    title: novoTitulo
   });
 }
 

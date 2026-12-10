@@ -12,18 +12,33 @@
     <button id="botao-sair" class="link">Sair</button>
   </header>
 
-  <main class="pagina">
-    <h1>Minhas Tarefas</h1>
-    <p id="contador" class="subtitulo"></p>
+  <div class="pagina">
+    <main class="conteudo">
+      <h1>Minhas Tarefas</h1>
+      <p class="subtitulo">Organize as tarefas do seu dia de trabalho.</p>
 
-    <form id="form-tarefa" class="nova-tarefa">
-      <input type="text" id="titulo" placeholder="+ O que você precisa fazer hoje? Escreva e aperte Enter" autocomplete="off">
-    </form>
+      <form id="form-tarefa" class="nova-tarefa">
+        <input type="text" id="titulo" placeholder="+ O que você precisa fazer hoje? Escreva e aperte Enter" autocomplete="off">
+      </form>
 
-    <p id="mensagem" class="mensagem"></p>
+      <p id="mensagem" class="mensagem"></p>
 
-    <ul id="lista"></ul>
-  </main>
+      <ul id="lista"></ul>
+    </main>
+
+    <!-- Contador do lado direito -->
+    <aside class="resumo">
+      <p class="resumo-titulo">Resumo</p>
+      <div class="numero">
+        <span>Em aberto</span>
+        <strong id="total-abertas">0</strong>
+      </div>
+      <div class="numero">
+        <span>Concluídas</span>
+        <strong id="total-feitas">0</strong>
+      </div>
+    </aside>
+  </div>
 
   <script src="api.js"></script>
   <script src="tarefas.js"></script>

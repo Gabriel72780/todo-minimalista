@@ -6,7 +6,8 @@ Lista de tarefas minimalista (inspirada no Notion) para organizar o dia de traba
 
 - Criar conta (cadastro)
 - Entrar (login com token)
-- Ver, criar, concluir e excluir tarefas
+- Ver, criar, editar, concluir e excluir tarefas (CRUD)
+- Contador de tarefas em aberto e concluídas
 
 ## Arquivos
 
