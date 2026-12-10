@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro | Minhas Tarefas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="caixa">
+    <h1>Criar conta</h1>
+    <p class="subtitulo">É rápido, só três campos.</p>
+
+    <form id="form-cadastro">
+      <label for="usuario">Usuário</label>
+      <input type="text" id="usuario" required>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" required>
+
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" required>
+
+      <button type="submit" id="botao-cadastrar">Criar conta</button>
+    </form>
+
+    <p id="mensagem" class="mensagem"></p>
+
+    <p class="rodape">Já tem conta? <a href="index.html">Entrar</a></p>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/cadastro.js"></script>
+</body>
+</html>

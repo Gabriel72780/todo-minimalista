@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Dia | Minhas Tarefas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <span>Olá, <strong id="nome-usuario"></strong></span>
+    <button id="botao-sair" class="link">Sair</button>
+  </header>
+
+  <main class="pagina">
+    <h1>Minhas Tarefas</h1>
+    <p id="contador" class="subtitulo"></p>
+
+    <form id="form-tarefa" class="nova-tarefa">
+      <input type="text" id="titulo" placeholder="+ O que você precisa fazer hoje? Escreva e aperte Enter" autocomplete="off">
+    </form>
+
+    <p id="mensagem" class="mensagem"></p>
+
+    <ul id="lista"></ul>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/tarefas.js"></script>
+</body>
+</html>
